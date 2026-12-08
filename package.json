@@ -57,7 +57,7 @@
     "gh-pages": "^6.3.0",
     "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "pdfjs-dist": "^6.5.438",
     "prettier": "^3.10.1",
     "typescript": "^5.6.3",
