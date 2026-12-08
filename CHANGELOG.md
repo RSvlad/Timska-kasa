@@ -2,6 +2,14 @@
 
 Формат прати [Keep a Changelog](https://keepachangelog.com/sr/1.1.0/), а верзионисање [Semantic Versioning](https://semver.org/lang/sr/).
 
+## [0.0.12](https://github.com/RSvlad/Timska-kasa/compare/timska-kasa-v0.0.11...timska-kasa-v0.0.12) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dompurify and websocket-driver to clear npm audit ([cd2887b](https://github.com/RSvlad/Timska-kasa/commit/cd2887b666afceabfdc5b0e1f911ff883ad405f9))
+* **deps:** update dompurify and websocket-driver to clear npm audit ([713f2c3](https://github.com/RSvlad/Timska-kasa/commit/713f2c305426009341ffed98e9d812db6adfaa01))
+
 ## [0.0.11](https://github.com/RSvlad/Timska-kasa/compare/timska-kasa-v0.0.10...timska-kasa-v0.0.11) (2026-11-17)
 
 
