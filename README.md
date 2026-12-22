@@ -198,6 +198,7 @@ firestore.rules · storage.rules # Правила приступа (извор �
 ### Предуслови
 
 - Node.js 22 (видети [`.nvmrc`](.nvmrc))
+- Java 25 или новији (потребан за Firebase Emulator, који користе `test:rules`, `test:e2e:emulator`, `dev:demo` и `demo:screenshots`)
 - Firebase пројекат са омогућеним Authentication (Google Sign-In), Firestore и Storage
 
 ### Кораци

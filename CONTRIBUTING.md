@@ -12,7 +12,7 @@ cp .env.example .env   # попунити Firebase конфигурацију
 npm run dev
 ```
 
-Потребан је Node.js 22 (`nvm use` ће прочитати [`.nvmrc`](.nvmrc)). За тестирање препоручујемо **посебан Firebase пројекат**, а не продукцијски.
+Потребан је Node.js 22 (`nvm use` ће прочитати [`.nvmrc`](.nvmrc)). За Firebase Emulator (скрипте `test:rules`, `test:e2e:emulator`, `dev:demo` и `demo:screenshots`) потребан је Java 25 или новији. За тестирање препоручујемо **посебан Firebase пројекат**, а не продукцијски.
 
 ## Радни ток
 

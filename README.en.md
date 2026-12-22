@@ -198,6 +198,7 @@ Each module keeps its own typed message catalog next to its code (e.g. `src/App.
 ### Prerequisites
 
 - Node.js 22 (see [`.nvmrc`](.nvmrc))
+- Java 25 or newer (required for the Firebase Emulator, used by `test:rules`, `test:e2e:emulator`, `dev:demo`, and `demo:screenshots`)
 - A Firebase project with Authentication (Google Sign-In), Firestore, and Storage enabled
 
 ### Steps
