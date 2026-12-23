@@ -2,6 +2,15 @@
 
 Формат прати [Keep a Changelog](https://keepachangelog.com/sr/1.1.0/), а верзионисање [Semantic Versioning](https://semver.org/lang/sr/).
 
+## [0.0.14](https://github.com/RSvlad/Timska-kasa/compare/timska-kasa-v0.0.13...timska-kasa-v0.0.14) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** patch semver ReDoS advisory ([60dbffc](https://github.com/RSvlad/Timska-kasa/commit/60dbffcd4560dbf3548681f90b40341e6b5ea913))
+* **deps:** resolve hono and semver advisories ([0defa2f](https://github.com/RSvlad/Timska-kasa/commit/0defa2f6181609fb5fb45755d268304210d2080a))
+* **deps:** revert typescript bump to 7.1.2 ([b887fa0](https://github.com/RSvlad/Timska-kasa/commit/b887fa03505b25e67e761b9b46e005615e6d6b91))
+
 ## [0.0.13](https://github.com/RSvlad/Timska-kasa/compare/timska-kasa-v0.0.12...timska-kasa-v0.0.13) (2026-12-08)
 
 
